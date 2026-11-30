@@ -23,3 +23,12 @@ data/synth/
 .claude/settings.local.json
 *.egg-info/
 site/
+
+# paper drafts live outside this repository (see README); never commit them here
+paper/
+papers/
+draft/
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
