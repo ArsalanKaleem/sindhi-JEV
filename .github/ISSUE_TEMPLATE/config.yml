@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://arsalankaleem.me/sindhi-JEV/
+    about: Install, command line, Python API, results and limitations.
+  - name: Live demo
+    url: https://huggingface.co/spaces/ArsalanKaleem/sindhijev
+    about: Try the checker in the browser before opening an issue.
