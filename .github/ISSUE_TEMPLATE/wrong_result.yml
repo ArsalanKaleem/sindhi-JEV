@@ -1,0 +1,22 @@
+name: Wrong result on a word
+description: The checker flags a correct word, misses an error, or flags the wrong letter
+labels: [model]
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: The word
+      description: Attach the word crop (drag the image here), and give the OCR text you checked and the correct text.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What the checker said
+      description: The p_wrong value and the flagged letters (or paste `--json` output).
+      render: text
+  - type: input
+    id: source
+    attributes:
+      label: Source of the image (optional)
+      description: Book, newspaper or website, and whether the image may be shared publicly.
