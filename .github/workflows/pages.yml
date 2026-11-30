@@ -31,7 +31,7 @@ jobs:
           case "$SPACE" in https://*) ;; *) echo "SINDHIJEV_SPACE must start with https://"; exit 1;; esac
           printf 'window.SINDHIJEV_API = "";\nwindow.SINDHIJEV_SPACE = %s;\n' "$(python -c 'import json,os; print(json.dumps(os.environ["SPACE"]))')" > site_src/assets/config.js
       - run: python site_src/build.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
   deploy:
